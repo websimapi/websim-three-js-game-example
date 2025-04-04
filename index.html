@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three.js Game Example</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.150.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.150.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div id="game-container"></div>
+        <div class="ui-overlay">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="instructions">
+                <p>Use arrow keys or WASD to move the cube</p>
+                <p>Collect the yellow spheres to score points</p>
+            </div>
+            <button id="download-btn">Download Desktop Version</button>
+        </div>
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <h2>Desktop Version</h2>
+                <p>To create a desktop version of this game, you would need to:</p>
+                <ol>
+                    <li>Use a tool like <a href="https://www.electronjs.org/" target="_blank">Electron</a> to package web applications as desktop apps</li>
+                    <li>Set up Node.js and npm on your computer</li>
+                    <li>Create an Electron project that loads this game</li>
+                    <li>Build the application for your platform (Windows, macOS, Linux)</li>
+                </ol>
+                <p>Unfortunately, browsers cannot directly create executable files for security reasons.</p>
+                <p>If you want to learn more about creating desktop applications from web code, check out:</p>
+                <ul>
+                    <li><a href="https://www.electronjs.org/docs/latest/tutorial/quick-start" target="_blank">Electron Quick Start</a></li>
+                    <li><a href="https://nwjs.io/" target="_blank">NW.js</a></li>
+                    <li><a href="https://tauri.app/" target="_blank">Tauri</a> (Rust-based alternative)</li>
+                </ul>
+                <button id="close-modal">Close</button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="game.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
